@@ -18,9 +18,14 @@
   <img src="assets/images/abstract_real.jpg" width="100%"/>
 </p>
 
-<p align="justify">
-  SCAN-Planner is a spatial collision-aware local planner, providing a <strong>robust low-level planning foundation</strong> for various upper-level tasks, such as autonomous exploration and vision-language navigation.
-</p>
+## 🔗 Related Projects
+
+SCAN-Planner is a spatial collision-aware local planner, providing a <strong>robust low-level planning foundation</strong> for the following embodied navigation projects:
+
+- [OpenXNav](https://github.com/wuyi2121/OpenXNav): A generalist embodied navigation system in the open world.
+- [UrbanAgent](https://wuyi2121.github.io/UrbanAgent/): A Zero-Shot Agentic System for Long-Horizon Urban Navigation.
+- [AgenticNav](https://agenticnav-vln.github.io/): Zero-shot vision-and-language navigation as a tool-calling harness.
+- [TravExplorer](https://github.com/wuyi2121/TravExplorer): Cross-Floor Embodied Exploration via Traversability-Aware 3D Planning.
 
 ## 🧭 System Overview
 
@@ -122,8 +127,6 @@ To support the robotics community and enhance the reproducibility of our work, w
 
 ## 🤓 Acknowledgements
 We would like to express our gratitude to the following projects, which have provided significant support and inspiration for our work:
-
-- Our planner supports various high-level tasks, such as a cross-floor embodied exploration project [TravExplorer](https://github.com/wuyi2121/TravExplorer).
 
 - Our localization module is based on [Elevator-LIO](https://github.com/xiaofan4122/Elevator-LIO), a robust multi-floor extension of [FAST-LIO2](https://github.com/hku-mars/FAST_LIO).
 
